@@ -2,14 +2,8 @@ Senior Security Engineer. PhD in Physics, EPFL.
 
 ## Open source
 
-Two ClickHouse projects are underway. Both are still private and will be published here.
-
-- dvf-clickhouse (coming soon): load France's open DVF property-sale data into ClickHouse.
-- Hub signal integrity study (coming soon): a metadata-only study of Hugging Face Hub metric integrity, in ClickHouse.
-
-Links will be added when the repositories are public.
-
-
+- [dvf-clickhouse](https://github.com/willyrlaborde-IC/dvf-clickhouse): load France's open DVF property-sale data into ClickHouse and query it with aggregate SQL.
+- [hub-signal-integrity-study](https://github.com/willyrlaborde-IC/hub-signal-integrity-study): a metadata-only feasibility study of Hugging Face Hub popularity counters, in ClickHouse.
 
 
 
