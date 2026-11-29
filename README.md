@@ -1,4 +1,4 @@
-Senior Security Engineer. PhD in Physics, EPFL.
+Senior Security Engineer. PhD in Physics from TCD & EPFL.
 
 ## Open source
 
